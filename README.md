@@ -1,11 +1,11 @@
 
 # Building practical AI systems
 
-I'm interested in the intersection of AI and systems engineering — making AI useful, efficient, private, and reliable.
+I work at the intersection of AI and systems engineering — making AI useful, efficient, private, and reliable.
 
 Previously at Microsoft, working across systems software, media platforms, security, and AI.
 
-### Current areas of interest
+### Current areas of focus
 
 - Local-first and privacy-preserving AI applications
 - LLM inference and performance optimization
